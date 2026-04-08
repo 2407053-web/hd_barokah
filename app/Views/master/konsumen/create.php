@@ -1,0 +1,24 @@
+<?= $this->include('templates/header') ?>
+<?= $this->include('templates/sidebar') ?>
+
+<div class="content">
+    <?= $this->include('templates/topbar') ?>
+
+
+
+<form action="<?= base_url('master/konsumen/store') ?>" method="post">
+<div class="mb-3">
+<label class="form-label">Nama Konsumen</label>
+<input type="text" name="nama_konsumen" class="form-control" required>
+</div>
+<div class="mb-3">
+<label class="form-label">Alamat</label>
+<input type="text" name="alamat" class="form-control" required>
+</div>
+<div class="mb-3">
+<label class="form-label">No HP</label>
+<input type="text" name="no_hp" class="form-control" required>
+</div>
+<button type="submit" class="btn btn-primary">Simpan</button>
+<a href="<?= base_url('master/konsumen') ?>" class="btn btn-secondary">Kembali</a>
+</form>
